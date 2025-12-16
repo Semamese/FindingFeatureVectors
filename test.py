@@ -69,6 +69,7 @@ def main():
         datefmt="%m/%d/%Y %H:%M:%S",
         level=logging.INFO,
     )
+    args.pretrained_model_name_or_path="Manojb/stable-diffusion-2-1-base"
     if not os.path.exists(args.output_dir):
         os.makedirs(args.output_dir)
     yaml = YAML()

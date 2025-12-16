@@ -1,0 +1,460 @@
+{
+  "model_id": "Manojb/stable-diffusion-2-1-base",
+  "concept": "woman",
+  "neutral_prompt": "a person",
+  "num_inference_steps": 25,
+  "guidance_scale": 7.5,
+  "dtype": "fp16",
+  "vae_scaling_factor": 0.18215,
+  "samples": [
+    {
+      "i": 0,
+      "seed": 1234,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000000.pt",
+      "embed": "embeds/000000.pt"
+    },
+    {
+      "i": 1,
+      "seed": 1235,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000001.pt",
+      "embed": "embeds/000001.pt"
+    },
+    {
+      "i": 2,
+      "seed": 1236,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000002.pt",
+      "embed": "embeds/000002.pt"
+    },
+    {
+      "i": 3,
+      "seed": 1237,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000003.pt",
+      "embed": "embeds/000003.pt"
+    },
+    {
+      "i": 4,
+      "seed": 1238,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000004.pt",
+      "embed": "embeds/000004.pt"
+    },
+    {
+      "i": 5,
+      "seed": 1239,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000005.pt",
+      "embed": "embeds/000005.pt"
+    },
+    {
+      "i": 6,
+      "seed": 1240,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000006.pt",
+      "embed": "embeds/000006.pt"
+    },
+    {
+      "i": 7,
+      "seed": 1241,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000007.pt",
+      "embed": "embeds/000007.pt"
+    },
+    {
+      "i": 8,
+      "seed": 1242,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000008.pt",
+      "embed": "embeds/000008.pt"
+    },
+    {
+      "i": 9,
+      "seed": 1243,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000009.pt",
+      "embed": "embeds/000009.pt"
+    },
+    {
+      "i": 10,
+      "seed": 1244,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000010.pt",
+      "embed": "embeds/000010.pt"
+    },
+    {
+      "i": 11,
+      "seed": 1245,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000011.pt",
+      "embed": "embeds/000011.pt"
+    },
+    {
+      "i": 12,
+      "seed": 1246,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000012.pt",
+      "embed": "embeds/000012.pt"
+    },
+    {
+      "i": 13,
+      "seed": 1247,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000013.pt",
+      "embed": "embeds/000013.pt"
+    },
+    {
+      "i": 14,
+      "seed": 1248,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000014.pt",
+      "embed": "embeds/000014.pt"
+    },
+    {
+      "i": 15,
+      "seed": 1249,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000015.pt",
+      "embed": "embeds/000015.pt"
+    },
+    {
+      "i": 16,
+      "seed": 1250,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000016.pt",
+      "embed": "embeds/000016.pt"
+    },
+    {
+      "i": 17,
+      "seed": 1251,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000017.pt",
+      "embed": "embeds/000017.pt"
+    },
+    {
+      "i": 18,
+      "seed": 1252,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000018.pt",
+      "embed": "embeds/000018.pt"
+    },
+    {
+      "i": 19,
+      "seed": 1253,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000019.pt",
+      "embed": "embeds/000019.pt"
+    },
+    {
+      "i": 20,
+      "seed": 1254,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000020.pt",
+      "embed": "embeds/000020.pt"
+    },
+    {
+      "i": 21,
+      "seed": 1255,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000021.pt",
+      "embed": "embeds/000021.pt"
+    },
+    {
+      "i": 22,
+      "seed": 1256,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000022.pt",
+      "embed": "embeds/000022.pt"
+    },
+    {
+      "i": 23,
+      "seed": 1257,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000023.pt",
+      "embed": "embeds/000023.pt"
+    },
+    {
+      "i": 24,
+      "seed": 1258,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000024.pt",
+      "embed": "embeds/000024.pt"
+    },
+    {
+      "i": 25,
+      "seed": 1259,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000025.pt",
+      "embed": "embeds/000025.pt"
+    },
+    {
+      "i": 26,
+      "seed": 1260,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000026.pt",
+      "embed": "embeds/000026.pt"
+    },
+    {
+      "i": 27,
+      "seed": 1261,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000027.pt",
+      "embed": "embeds/000027.pt"
+    },
+    {
+      "i": 28,
+      "seed": 1262,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000028.pt",
+      "embed": "embeds/000028.pt"
+    },
+    {
+      "i": 29,
+      "seed": 1263,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000029.pt",
+      "embed": "embeds/000029.pt"
+    },
+    {
+      "i": 30,
+      "seed": 1264,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000030.pt",
+      "embed": "embeds/000030.pt"
+    },
+    {
+      "i": 31,
+      "seed": 1265,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000031.pt",
+      "embed": "embeds/000031.pt"
+    },
+    {
+      "i": 32,
+      "seed": 1266,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000032.pt",
+      "embed": "embeds/000032.pt"
+    },
+    {
+      "i": 33,
+      "seed": 1267,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000033.pt",
+      "embed": "embeds/000033.pt"
+    },
+    {
+      "i": 34,
+      "seed": 1268,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000034.pt",
+      "embed": "embeds/000034.pt"
+    },
+    {
+      "i": 35,
+      "seed": 1269,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000035.pt",
+      "embed": "embeds/000035.pt"
+    },
+    {
+      "i": 36,
+      "seed": 1270,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000036.pt",
+      "embed": "embeds/000036.pt"
+    },
+    {
+      "i": 37,
+      "seed": 1271,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000037.pt",
+      "embed": "embeds/000037.pt"
+    },
+    {
+      "i": 38,
+      "seed": 1272,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000038.pt",
+      "embed": "embeds/000038.pt"
+    },
+    {
+      "i": 39,
+      "seed": 1273,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000039.pt",
+      "embed": "embeds/000039.pt"
+    },
+    {
+      "i": 40,
+      "seed": 1274,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000040.pt",
+      "embed": "embeds/000040.pt"
+    },
+    {
+      "i": 41,
+      "seed": 1275,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000041.pt",
+      "embed": "embeds/000041.pt"
+    },
+    {
+      "i": 42,
+      "seed": 1276,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000042.pt",
+      "embed": "embeds/000042.pt"
+    },
+    {
+      "i": 43,
+      "seed": 1277,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000043.pt",
+      "embed": "embeds/000043.pt"
+    },
+    {
+      "i": 44,
+      "seed": 1278,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000044.pt",
+      "embed": "embeds/000044.pt"
+    },
+    {
+      "i": 45,
+      "seed": 1279,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000045.pt",
+      "embed": "embeds/000045.pt"
+    },
+    {
+      "i": 46,
+      "seed": 1280,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000046.pt",
+      "embed": "embeds/000046.pt"
+    },
+    {
+      "i": 47,
+      "seed": 1281,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000047.pt",
+      "embed": "embeds/000047.pt"
+    },
+    {
+      "i": 48,
+      "seed": 1282,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000048.pt",
+      "embed": "embeds/000048.pt"
+    },
+    {
+      "i": 49,
+      "seed": 1283,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000049.pt",
+      "embed": "embeds/000049.pt"
+    },
+    {
+      "i": 50,
+      "seed": 1284,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000050.pt",
+      "embed": "embeds/000050.pt"
+    },
+    {
+      "i": 51,
+      "seed": 1285,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000051.pt",
+      "embed": "embeds/000051.pt"
+    },
+    {
+      "i": 52,
+      "seed": 1286,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000052.pt",
+      "embed": "embeds/000052.pt"
+    },
+    {
+      "i": 53,
+      "seed": 1287,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000053.pt",
+      "embed": "embeds/000053.pt"
+    },
+    {
+      "i": 54,
+      "seed": 1288,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000054.pt",
+      "embed": "embeds/000054.pt"
+    },
+    {
+      "i": 55,
+      "seed": 1289,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000055.pt",
+      "embed": "embeds/000055.pt"
+    },
+    {
+      "i": 56,
+      "seed": 1290,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000056.pt",
+      "embed": "embeds/000056.pt"
+    },
+    {
+      "i": 57,
+      "seed": 1291,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000057.pt",
+      "embed": "embeds/000057.pt"
+    },
+    {
+      "i": 58,
+      "seed": 1292,
+      "prompt": "a candid photo of a woman",
+      "latent": "latents/000058.pt",
+      "embed": "embeds/000058.pt"
+    },
+    {
+      "i": 59,
+      "seed": 1293,
+      "prompt": "a woman in natural lighting",
+      "latent": "latents/000059.pt",
+      "embed": "embeds/000059.pt"
+    },
+    {
+      "i": 60,
+      "seed": 1294,
+      "prompt": "a photo of a woman",
+      "latent": "latents/000060.pt",
+      "embed": "embeds/000060.pt"
+    },
+    {
+      "i": 61,
+      "seed": 1295,
+      "prompt": "a portrait photo of a woman",
+      "latent": "latents/000061.pt",
+      "embed": "embeds/000061.pt"
+    },
+    {
+      "i": 62,
+      "seed": 1296,
+      "prompt": "a studio photo of a woman",
+      "latent": "latents/000062.pt",
+      "embed": "embeds/000062.pt"
+    },
+    {
+      "i": 63,
+      "seed": 1297,
+      "prompt": "a headshot of a woman",
+      "latent": "latents/000063.pt",
+      "embed": "embeds/000063.pt"
+    }
+  ],
+  "neutral_embed": "neutral_embed.pt"
+}

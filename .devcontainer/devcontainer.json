@@ -1,0 +1,11 @@
+{
+  "name": "cuda-dev",
+  "image": "nvidia/cuda:11.7.1-devel-ubuntu20.04",
+  "runArgs": ["--gpus", "all"],
+  "workspaceFolder": "/workspace",
+  "mounts": [
+    "source=/home/xc/code/InterpretDiffusion,target=/workspace,type=bind"
+  ],
+  "remoteUser": "root",
+  "postCreateCommand": "apt-get update && apt-get install -y software-properties-common curl && add-apt-repository ppa:deadsnakes/ppa -y && apt-get update && apt-get install -y python3.9 python3.9-distutils python3.9-venv && update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.9 1 && curl -sS https://bootstrap.pypa.io/get-pip.py | python3.9 && python3 -m venv .venv && . .venv/bin/activate && pip install -U pip && if [ -f requirements.txt ]; then pip install -r requirements.txt; fi"
+}

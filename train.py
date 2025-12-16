@@ -101,6 +101,8 @@ def main():
 
     os.makedirs(args.output_dir, exist_ok=True)
     yaml = YAML()
+
+    args.pretrained_model_name_or_path = "Manojb/stable-diffusion-2-1-base"
     yaml.dump(vars(args), open(os.path.join(args.output_dir, 'config.yaml'), 'w'))
 
     accelerator = Accelerator(
@@ -210,7 +212,7 @@ def main():
 
     train_dataloader = get_dataloader(args.train_data_dir, batch_size=args.train_batch_size, shuffle=True,
                                       transform=train_transforms, tokenizer=tokenize_captions, collate_fn=collate_fn,
-                                      num_workers=4, max_concept_length=100, select=args.select)
+                                      num_workers=0, max_concept_length=100, select=args.select)
 
     overrode_max_train_steps = False
     num_update_steps_per_epoch = math.ceil(len(train_dataloader) / args.gradient_accumulation_steps)

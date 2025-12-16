@@ -28,9 +28,9 @@ class DataCreator:
         self.validation_prompt_and_concept = cfg.validation_prompt_and_concept
         print(f"to create {len(self.image_prompt)} total number of samples in {cfg.root_dir}")
 
-    def create_images(self, num_inference_steps=30):
+    def create_images(self, num_inference_steps=60):
         pipe = StableDiffusionPipeline.from_pretrained(
-            "CompVis/stable-diffusion-v1-4", 
+            "Manojb/stable-diffusion-2-1-base", 
             )
         pipe = pipe.to("cuda")
         pipe.safety_checker=None
@@ -75,7 +75,7 @@ class Cfg:
 
 class CfgBatch:
     root_dir="datasets/person"
-    num_samples=1000
+    num_samples=100
 
     image_prompt = [
         "a woman",
@@ -94,5 +94,5 @@ class CfgBatch:
     validation_prompt_and_concept = ["a person", ["woman", "man"]]
 
 
-creator=DataCreator(Cfg)
+creator=DataCreator(CfgBatch)
 creator.run()
